@@ -22,8 +22,6 @@ export function ServicesTabs() {
     refs.current[next]?.focus();
   };
 
-  const s = services[active];
-
   return (
     <div className={styles.wrap}>
       <div role="tablist" aria-label="Servicios" aria-orientation="vertical" className={styles.tabs} onKeyDown={onKeyDown}>
@@ -34,7 +32,7 @@ export function ServicesTabs() {
             role="tab"
             id={`tab-${svc.key}`}
             aria-selected={i === active}
-            aria-controls="panel-servicio"
+            aria-controls={`panel-${svc.key}`}
             tabIndex={i === active ? 0 : -1}
             className={styles.tab}
             onClick={() => setActive(i)}
@@ -45,12 +43,23 @@ export function ServicesTabs() {
         ))}
       </div>
 
-      <div role="tabpanel" id="panel-servicio" aria-labelledby={`tab-${s.key}`} className={styles.card}>
-        <ServiceIcon name={s.key} className={styles.icon} />
-        <h3 className="sr-only">{s.title}</h3>
-        <p>{s.text}</p>
-        <Button href={s.href} variant="secondary" icon={<ArrowIcon />}>Ver detalles</Button>
-      </div>
+      {services.map((svc, i) => (
+        <div
+          key={svc.key}
+          role="tabpanel"
+          id={`panel-${svc.key}`}
+          aria-labelledby={`tab-${svc.key}`}
+          hidden={i !== active}
+          className={styles.card}
+        >
+          <ServiceIcon name={svc.key} className={styles.icon} />
+          <h3 className="sr-only">{svc.title}</h3>
+          <p>{svc.text}</p>
+          <Button href={svc.href} variant="secondary" icon={<ArrowIcon />} className={styles.cardBtn}>
+            {svc.cta}
+          </Button>
+        </div>
+      ))}
     </div>
   );
 }

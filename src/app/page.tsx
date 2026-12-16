@@ -25,7 +25,13 @@ export default function Home() {
             Diseño web con alma (y un poquito de magia)
           </h1>
           {/* SLOT: avatar-hero → Ika (R3F/GLB <1MB o Lottie). ALT: «Kirari, Rinkaku e Ika, los avatares de Soulett Studio, dando vida a una página web» */}
-          <Slot name="avatar-hero" variant="ghost" label="Avatar hero · Ika" className={styles.heroAvatar} />
+          <Slot
+            name="avatar-hero"
+            variant="ghost"
+            label="Avatar hero · Ika"
+            alt="Kirari, Rinkaku e Ika, los avatares de Soulett Studio, dando vida a una página web"
+            className={styles.heroAvatar}
+          />
         </div>
       </section>
       <Wave from="lemon" to="violet" overlap />
@@ -35,7 +41,7 @@ export default function Home() {
         <div className="container">
           <Reveal>
             <p className={`lead ${styles.introText}`}>
-              Somos Soulett Studio, un estudio creativo donde la tecnología, el diseño y el arte trabajan en equipo. Tomamos lo que te gusta y lo transformamos hasta darle alma: páginas web, animaciones y experiencias digitales hechas a la medida de tu marca, estés donde estés.
+              Somos Soulett Studio, un estudio creativo de desarrollo y diseño web, motion graphics, 3D y posicionamiento SEO donde la tecnología y el arte trabajan en equipo. Desde Ecuador trabajamos de forma 100% remota con marcas de toda Latinoamérica y el mundo, creando páginas web a medida con código propio, rápidas y pensadas para convertir visitas en clientes, sin plantillas genéricas.
             </p>
             <div className={styles.ctas}>
               <Button href="/contacto" icon={<PlaneIcon />}>Cuéntanos tu idea</Button>
@@ -48,7 +54,7 @@ export default function Home() {
           <Reveal>
             <h2 className="title">Lo que hacemos por tu marca</h2>
             <p className={`lead ${styles.sub}`}>
-              Cinco servicios, un mismo objetivo: que tu presencia digital se vea increíble, funcione bien y la gente correcta te encuentre.
+              Cinco servicios, un mismo objetivo: que tu presencia digital se vea increíble, cargue rápido y la gente correcta te encuentre.
             </p>
           </Reveal>
           <ServicesTabs />

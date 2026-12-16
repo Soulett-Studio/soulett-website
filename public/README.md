@@ -22,7 +22,7 @@ Cada espacio es un `<Slot name="...">` en el código. Para completarlo, guarda e
 
 | Slot (`name`)                  | Dónde aparece              | ALT (copy)                                                                       | Archivo sugerido                  | Dimensiones |
 | ------------------------------ | -------------------------- | -------------------------------------------------------------------------------- | --------------------------------- | ----------- |
-| svc-diseno-web-wireframes      | Servicios · Diseño web     | Wireframes y diseño de interfaz UX/UI de Soulett Studio                          | public/avatars/svc-diseno-web.webp| 1200 × 900  |
+| svc-diseno-web-wireframes      | Servicios · Diseño web     | Arquitectura de información, guía visual y diseño de interfaz UX/UI de Soulett Studio | public/avatars/svc-diseno-web.webp| 1200 × 900  |
 | svc-desarrollo-web-responsivo  | Servicios · Desarrollo web | Página web responsiva desarrollada por Soulett Studio vista en celular y computadora | public/avatars/svc-desarrollo-web.webp | 1200 × 900 |
 | svc-motion-fotograma           | Servicios · Motion graphics| Fotograma de una animación en motion graphics de Soulett Studio                  | public/avatars/svc-motion.webp    | 1200 × 900  |
 | svc-3d-modelo                  | Servicios · Diseño 3D      | Modelo 3D de personaje creado por Soulett Studio                                 | public/avatars/svc-3d.webp        | 1200 × 900  |
@@ -49,7 +49,7 @@ Proporción del contenedor 4:3: usar **1200 × 900 px** (WebP/AVIF). Los ALT del
 
 | Slot (`name`)     | Dónde aparece        | ALT (copy)                                                                         | Archivo sugerido                   | Dimensiones |
 | ----------------- | -------------------- | ---------------------------------------------------------------------------------- | ---------------------------------- | ----------- |
-| trabajos-web-1    | Trabajos · Web       | Ejemplo de diseño web: página de [nombre del proyecto] creada por Soulett Studio   | public/avatars/trabajos-web-1.webp | 1200 × 900  |
-| trabajos-motion-1 | Trabajos · Motion    | Fotograma de la animación [nombre del proyecto] por Soulett Studio                 | public/avatars/trabajos-motion-1.webp | 1200 × 900 |
+| trabajos-web-1    | Trabajos · Web       | Ejemplo de diseño web responsivo: página de [nombre del proyecto] creada por Soulett Studio | public/avatars/trabajos-web-1.webp | 1200 × 900  |
+| trabajos-motion-1 | Trabajos · Motion    | Fotograma de la animación en motion graphics [nombre del proyecto] por Soulett Studio | public/avatars/trabajos-motion-1.webp | 1200 × 900 |
 | trabajos-3d-1     | Trabajos · Diseño 3D | Modelo 3D de [nombre del proyecto] creado por Soulett Studio                       | public/avatars/trabajos-3d-1.webp  | 1200 × 900  |
-| trabajos-lab-1    | Trabajos · Laboratorio | (el copy no trae ALT: pendiente; si es decorativo, alt vacío)                    | public/avatars/trabajos-lab-1.webp | 1200 × 900  |
+| trabajos-lab-1    | Trabajos · Laboratorio | Experimento de laboratorio creativo [nombre del experimento] de Soulett Studio   | public/avatars/trabajos-lab-1.webp | 1200 × 900  |

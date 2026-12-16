@@ -16,16 +16,16 @@ export const metadata: Metadata = {
 
 const faqs = [
   {
-    q: "¿Cuánto cuesta una página web?",
-    a: "Depende de lo que necesites: no es lo mismo una landing page que una tienda en línea con animaciones 3D. Cuéntanos tu idea y te enviamos una cotización a medida, sin compromiso.",
+    q: "¿Cuál es el precio de una página web?",
+    a: `El precio de una página web depende del alcance y de lo que necesites: no es lo mismo una landing page que un sitio corporativo, una tienda en línea o una web con animaciones 3D interactivas. Nuestros proyectos a medida parten ${site.minPriceUsd} y te enviamos una propuesta escrita con alcance y precio cerrado sin compromiso, para que tengas claridad total sobre los precios de diseño web desde el inicio.`,
   },
   {
     q: "¿Cuánto tiempo toma hacer mi proyecto?",
-    a: "Cada proyecto es distinto. Al cotizar te compartimos un cronograma claro con cada etapa, para que sepas exactamente qué esperar y cuándo.",
+    a: `Cada proyecto es distinto, pero en promedio un sitio web a medida toma entre ${site.estimatedWeeks} desde la definición de contenidos y aprobación del diseño. Al cotizar te compartimos un cronograma claro por etapas para que sepas exactamente qué esperar y cuándo.`,
   },
   {
-    q: "¿Trabajan con clientes fuera de Ecuador?",
-    a: "¡Claro! Todo nuestro proceso funciona en línea: reuniones por videollamada, avances compartidos y entregas digitales. Da igual si estás en Quito, Bogotá, Lima o Madrid.",
+    q: "¿Trabajan con clientes fuera de Ecuador y en toda Latinoamérica?",
+    a: "¡Claro! Todo nuestro proceso funciona 100% en línea: reuniones por videollamada en sincronía horaria, avances compartidos y entregas digitales. Atendemos a marcas y emprendedores en Ecuador, toda Latinoamérica y el resto del mundo.",
   },
   {
     q: "¿Y si todavía no tengo clara mi idea?",
@@ -33,7 +33,7 @@ const faqs = [
   },
   {
     q: "¿Mi página web aparecerá en Google?",
-    a: "Todos nuestros sitios se construyen con SEO técnico desde la base. Si además quieres trabajar el posicionamiento a fondo, también te ayudamos con eso.",
+    a: "Todos nuestros sitios se construyen con SEO técnico desde la base (velocidad optimizada, estructura semántica, datos estructurados y conexión con Search Console). Si además quieres trabajar el posicionamiento en Google a fondo, también te ayudamos con eso.",
   },
 ];
 
@@ -47,9 +47,9 @@ export default function Contacto() {
       {/* 1 · HERO + FORMULARIO (Lemon) */}
       <section className={`section ${shared.pageHero} ${styles.hero}`} aria-labelledby="contacto-title">
         <div className="container">
-          <h1 id="contacto-title" className="display">Cuéntanos tu idea, nosotros le damos alma</h1>
+          <h1 id="contacto-title" className="display">Cotiza tu página web, animación o 3D: hablemos de tu idea</h1>
           <p className="lead">
-            No importa si tienes todo clarísimo o solo una corazonada. ¿Buscabas una agencia de diseño web? Somos algo mejor: un estudio creativo pequeño y cercano, donde hablas directo con quien diseña, programa y anima tu proyecto. Escríbenos y armamos juntos el camino para tu página web, animación o proyecto 3D.
+            No importa si tienes todo clarísimo o solo una corazonada. ¿Buscabas una agencia o empresa de diseño web? Somos algo mejor: un estudio creativo cercano donde hablas directo con quien diseña, programa y anima tu proyecto. Trabajamos 100% en remoto desde Ecuador para toda Latinoamérica; escríbenos para conocer el precio de tu página web a medida, animación o proyecto 3D y armamos juntos el camino.
           </p>
           <div id="formulario" className={styles.formSection}>
             <h2 className={`title ${styles.formTitle}`}>Escríbenos</h2>
@@ -96,8 +96,8 @@ export default function Contacto() {
             </Reveal>
             <Reveal>
               <article className={`${shared.card} ${styles.way}`}>
-                <h3 className="card-title">Desde Ecuador, para el mundo</h3>
-                <p>Nuestro estudio está en Loja, Ecuador, y trabajamos de forma remota con marcas y emprendedores de cualquier lugar.</p>
+                <h3 className="card-title">Desde Ecuador, para toda Latinoamérica y el mundo</h3>
+                <p>Nuestro estudio trabaja desde Ecuador de forma 100% remota con marcas y emprendedores de toda Latinoamérica y cualquier lugar del mundo.</p>
               </article>
             </Reveal>
           </div>
@@ -109,7 +109,7 @@ export default function Contacto() {
       <section className={`section ${styles.closing}`} aria-labelledby="faq-title">
         <div className="container">
           <Reveal>
-            <h2 id="faq-title" className={`title ${styles.blockTitle}`}>Preguntas frecuentes</h2>
+            <h2 id="faq-title" className={`title ${styles.blockTitle}`}>Preguntas frecuentes (FAQ)</h2>
             <div className={styles.faq}>
               {faqs.map((f) => (
                 <div key={f.q}>

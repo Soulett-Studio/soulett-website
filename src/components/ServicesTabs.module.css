@@ -91,7 +91,9 @@
   min-height: 460px;
   align-content: center;
 }
+.card[hidden] { display: none; }
 .card p { max-width: 36ch; }
+.cardBtn { line-height: 1.2; text-align: center; }
 .icon { width: 96px; height: 96px; color: var(--violet); }
 
 @media (max-width: 860px) {

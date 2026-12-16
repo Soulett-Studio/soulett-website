@@ -7,7 +7,7 @@ Sitio corporativo de Soulett Studio (soulett.com). Next.js (App Router) + TypeSc
 ## Fuentes de verdad (en este orden)
 
 1. **`home.png`** → estructura, composición, márgenes, ondas, formas y orden de secciones del Home. Se replica tal cual.
-2. **`COPY_SOULETT_STUDIO.docx.md`** → TODO el contenido del sitio: textos, H1/H2/H3, enlaces, ALT de imágenes, SEO (Meta Title/Description). Si algo no se distingue en la imagen, manda el copy. **Nunca inventar ni reescribir textos**; si falta, se pregunta.
+2. **`COPY_SOULETT_STUDIO.md`** → TODO el contenido del sitio: textos, H1/H2/H3, enlaces, ALT de imágenes, SEO (Meta Title/Description). Si algo no se distingue en la imagen, manda el copy. **Nunca inventar ni reescribir textos**; si falta, se pregunta.
 3. **`soulett-guia-diseno-web.md`** → paleta, tipografía, contrastes, formas, olas, enfoque técnico y accesibilidad. Se usa **ni más ni menos** de lo que dice.
 
 Si dos fuentes se contradicen: la imagen manda en estructura, la guía manda en color/tipografía/accesibilidad, el copy manda en texto. Toda contradicción se reporta al usuario, no se resuelve en silencio.

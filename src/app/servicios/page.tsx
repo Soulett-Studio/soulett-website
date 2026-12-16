@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 };
 
 const index = [
-  { label: "Diseño web", href: "/servicios#diseno-web" },
+  { label: "Diseño web (UX/UI)", href: "/servicios#diseno-web" },
   { label: "Desarrollo web", href: "/servicios#desarrollo-web" },
   { label: "Motion graphics", href: "/servicios#motion" },
   { label: "Diseño 3D", href: "/servicios#3d" },
@@ -41,27 +41,30 @@ const blocks: Block[] = [
     icon: "ux",
     title: "Diseño web (UX/UI)",
     intro:
-      "El diseño web es todo lo que ves y sientes al usar un sitio: cómo se organiza la información, los colores, la tipografía y el camino que recorre tu cliente hasta escribirte. Diseñamos la experiencia (UX) y la interfaz (UI) a la medida de tu marca, antes de escribir una sola línea de código.",
+      "El diseño web es todo lo que ves y sientes al usar un sitio: cómo se organiza la información, los colores, la tipografía y el recorrido que lleva a tu cliente hasta escribirte. Con enfoque de diseño UX/UI, definimos la estructura y la dirección visual a la medida de tu marca a partir de una propuesta clave, para validar el estilo rápido sin perder semanas en bocetos estáticos.",
     includes:
-      "Arquitectura de la información, wireframes, diseño de interfaz para celular y computadora, prototipo navegable para que pruebes tu web antes de construirla y guía visual para que todo se vea coherente.",
+      "Arquitectura de la información y mapa del sitio, esquema de estructura por secciones, propuesta visual de página principal (Home) en versión escritorio, y guía de estilo base (colores, tipografía, componentes y contrastes accesibles) que marca el norte de todo el sitio. Si necesitas vistas móviles o pantallas internas adicionales en Figma para un equipo externo, las cotizamos a medida.",
     ideal:
-      "Marcas que quieren renovar una web que ya no las representa, emprendedores que quieren validar su idea antes de programar y equipos que ya tienen desarrollador pero les falta quien diseñe.",
+      "Marcas que quieren renovar una web que ya no las representa, emprendedores que buscan definir la estructura y el estilo visual de su sitio antes de pasar a código, y proyectos que necesitan claridad visual rápida sin procesos eternos.",
     link: { label: "Ver ejemplos de diseño web", href: "/trabajos#web" },
-    slot: { name: "svc-diseno-web-wireframes", alt: "Wireframes y diseño de interfaz UX/UI de Soulett Studio" },
+    slot: {
+      name: "svc-diseno-web-wireframes",
+      alt: "Arquitectura de información, guía visual y diseño de interfaz UX/UI de Soulett Studio",
+    },
   },
   {
     id: "desarrollo-web",
     icon: "dev",
     title: "Desarrollo web",
     intro:
-      "El desarrollo web es lo que hace que ese diseño funcione de verdad. Lo convertimos en código limpio, rápido y seguro, con tecnologías modernas: lo que aprobaste en el diseño es exactamente lo que vas a ver en pantalla.",
+      "El desarrollo web es lo que hace que esa dirección visual cobre vida y convierta visitas en contactos. Construimos sobre código limpio, moderno y sin plantillas pesadas: tomamos el estilo aprobado en el Home y desarrollamos cada vista en un entorno de prueba real y navegable, con carga rápida por debajo de 2,5 segundos.",
     includes:
-      "Programación del sitio a partir del diseño, versión responsiva para todos los dispositivos, formularios e integraciones (WhatsApp, redes, analítica), sitios administrables para que actualices tu contenido, experiencias interactivas y SEO técnico de base.",
+      "Programación a medida a partir de la dirección visual aprobada, adaptación móvil y diseño web responsivo para celular, tablet y computadora, vistas navegables en vivo durante el proceso, optimización de Core Web Vitals, formularios e integraciones (WhatsApp, redes, pasarelas de pago según proyecto, Google Analytics 4 y Google Search Console), sitios administrables, experiencias interactivas y SEO técnico de base.",
     ideal:
-      "Negocios que ya tienen un diseño y necesitan llevarlo a la web, marcas que quieren una web rápida y fácil de actualizar, y proyectos con funciones a medida.",
+      "Negocios en toda Latinoamérica que ya tienen un diseño y necesitan llevarlo a la web, marcas que buscan un sitio veloz y fácil de actualizar, y proyectos con funciones o animaciones a medida.",
     together: {
       title: "¿Y si los pido juntos?",
-      text: "Puedes contratarlos por separado, pero juntos se lucen: quien diseña y quien programa trabajan en el mismo equipo, así que nada se pierde en el camino entre el diseño y la web final.",
+      text: "Es nuestra combinación favorita y la más ágil: aprobamos juntos la estructura y el estilo del Home, y pasamos directo a construir las demás páginas en código real. Como quien diseña y quien programa trabajan en el mismo equipo, ahorras semanas de ida y vuelta y ves tu sitio funcionando de verdad desde muy temprano.",
     },
     link: { label: "Ver ejemplos de desarrollo web", href: "/trabajos#web" },
     slot: {
@@ -74,11 +77,11 @@ const blocks: Block[] = [
     icon: "motion",
     title: "Motion graphics",
     intro:
-      "Animaciones que explican, sorprenden y se quedan en la cabeza. Convertimos tu mensaje en movimiento para que se entienda en segundos y no pase desapercibido en el scroll.",
+      "Animaciones que explican, sorprenden y se quedan en la cabeza. Convertimos tu mensaje en movimiento hecho a medida —sin plantillas repetidas— para que se entienda en segundos y no pase desapercibido en el scroll.",
     includes:
-      "Animaciones para redes sociales, intros y animaciones de logo, videos explicativos, animación de personajes y microanimaciones para tu sitio web.",
+      "Animaciones para redes sociales, intros y animaciones de logo, videos explicativos para servicios o software, animación de personajes y microanimaciones ligeras para tu sitio web.",
     ideal:
-      "Marcas que quieren destacar en Instagram y TikTok, lanzamientos de producto y servicios que son difíciles de explicar solo con texto.",
+      "Marcas que quieren destacar en Instagram y TikTok, lanzamientos de producto y servicios complejos que son difíciles de explicar solo con texto.",
     link: { label: "Ver ejemplos de motion graphics", href: "/trabajos#motion" },
     slot: { name: "svc-motion-fotograma", alt: "Fotograma de una animación en motion graphics de Soulett Studio" },
   },
@@ -87,11 +90,11 @@ const blocks: Block[] = [
     icon: "3d",
     title: "Diseño 3D",
     intro:
-      "Modelamos personajes, productos y escenas en 3D que le dan a tu marca una presencia imposible de ignorar, en la web, en video o en redes.",
+      "Modelamos personajes, mascotas corporativas, productos y escenas en 3D que le dan a tu marca una presencia imposible de ignorar, tanto en video y redes como integrados de forma ligera en tu sitio web.",
     includes:
-      "Modelado y texturizado, renders de producto, personajes y mascotas de marca, animación 3D y escenas 3D interactivas para sitios web.",
+      "Modelado y texturizado, renders de producto, personajes y mascotas de marca, animación 3D y escenas 3D interactivas optimizadas en formato web ligero para no frenar la carga de tu página.",
     ideal:
-      "Marcas que quieren mostrar productos de forma distinta, crear una mascota propia o sumar una experiencia interactiva que nadie más tiene.",
+      "Marcas que quieren presentar productos de forma distinta, crear una mascota propia memorable o sumar una experiencia interactiva en su web que nadie más tiene.",
     link: { label: "Ver ejemplos de diseño 3D", href: "/trabajos#3d" },
     slot: { name: "svc-3d-modelo", alt: "Modelo 3D de personaje creado por Soulett Studio" },
   },
@@ -100,15 +103,15 @@ const blocks: Block[] = [
 const seoCards = [
   {
     title: "SEO técnico",
-    text: "Optimizamos la velocidad, la estructura, la indexación y la versión móvil de tu sitio para que Google lo entienda y lo valore. Es la base de todo y la incluimos en cada web que hacemos.",
+    text: "Optimizamos la velocidad de carga, la estructura semántica, el marcado de datos estructurados (Schema), la indexación y la versión móvil de tu sitio para que Google lo entienda y lo valore. Es la base de todo y la incluimos en cada web que hacemos.",
   },
   {
-    title: "SEO on-page y contenido",
-    text: "Investigamos las palabras clave que usan tus clientes y las aplicamos en títulos, descripciones, encabezados y textos, sin sonar a robot.",
+    title: "SEO on-page y visibilidad en IA",
+    text: "Investigamos las palabras clave que usan tus clientes y las aplicamos en títulos, descripciones, encabezados y textos claros, sin sonar a robot, preparando tu contenido tanto para Google como para motores de respuesta (AEO/GEO).",
   },
   {
-    title: "SEO local",
-    text: "Configuramos y optimizamos tu perfil de Google Business para que aparezcas en el mapa cuando te buscan cerca.",
+    title: "SEO local y regional",
+    text: "Configuramos y optimizamos tu perfil de Google Business y la arquitectura regional para fortalecer tu presencia orgánica en los mercados donde operan tus clientes.",
   },
 ];
 
@@ -123,10 +126,10 @@ export default function Servicios() {
       <section className={`section ${shared.pageHero}`} aria-labelledby="servicios-title">
         <div className="container">
           <h1 id="servicios-title" className="display">
-            Servicios para que tu marca cobre vida (y la encuentren)
+            Servicios de diseño web, 3D, motion y SEO para tu marca
           </h1>
           <p className="lead">
-            Diseño web, desarrollo web, motion graphics, diseño 3D y posicionamiento SEO. Puedes pedirnos uno o combinarlos todos: como trabajamos en el mismo equipo, cada pieza encaja con la otra desde el primer día.
+            Reunimos desarrollo y diseño web, diseño UX/UI, motion graphics, diseño 3D y posicionamiento SEO en un mismo equipo. Trabajamos 100% en remoto desde Ecuador para marcas de toda Latinoamérica y el resto del mundo: puedes pedirnos un servicio o combinarlos todos para que cada pieza encaje desde el primer día.
           </p>
           <ul className={shared.pills}>
             {index.map((i) => (
@@ -183,7 +186,7 @@ export default function Servicios() {
               Posicionamiento SEO
             </h2>
             <p className="lead">
-              Un sitio bonito que nadie encuentra es como una tienda increíble en una calle sin salida. Trabajamos el posicionamiento web de tu marca para que aparezcas en Google cuando tus clientes te buscan.
+              Un sitio bonito que nadie encuentra es como una tienda increíble en una calle sin salida. Trabajamos el posicionamiento web de tu marca para que aparezcas en Google —y en las respuestas de buscadores con inteligencia artificial— cuando tus clientes te buscan en tu país, en Latinoamérica o en el exterior.
             </p>
           </Reveal>
           <div className={styles.seoGrid}>
@@ -209,7 +212,7 @@ export default function Servicios() {
           <Reveal className={styles.combined}>
             <h2 className="title">Lo mejor viene combinado</h2>
             <p className="lead">
-              Una web con animaciones propias, un personaje 3D que guía a tus visitantes y SEO desde la base: eso es lo que pasa cuando todos los servicios trabajan juntos. Cuéntanos qué necesitas y armamos una propuesta a tu medida.
+              Una web veloz con animaciones propias, un personaje 3D que guía a tus visitantes y SEO técnico desde la base: eso es lo que pasa cuando todos los servicios trabajan juntos. Cuéntanos qué necesitas y armamos una propuesta a tu medida.
             </p>
             <h3 className="card-title">Así trabajamos</h3>
             <p className="lead">

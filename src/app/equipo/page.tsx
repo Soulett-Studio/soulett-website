@@ -24,8 +24,8 @@ const members = [
     tag: "Quien le da vida a la forma",
     subtitle: "Diseño UX/UI y desarrollo web",
     paragraphs: [
-      "Carolina es ingeniera en computación y desarrolladora frontend con ojo para el diseño UX/UI. Convierte ideas en sitios web rápidos, intuitivos y bien construidos, y se asegura de que todo funcione igual de bien en el celular que en la computadora.",
-      "Como Kirari, es quien le da vida a cada proyecto: toma la forma y la convierte en una web que se mueve, responde y funciona.",
+      "Carolina es ingeniera en computación y desarrolladora frontend con ojo para el diseño UX/UI. Convierte ideas en sitios web profesionales, rápidos, intuitivos y bien construidos, y se asegura de que todo funcione igual de bien en el celular que en la computadora.",
+      "Como Kirari, es quien le da vida a cada proyecto: toma la forma y la convierte en una web que se mueve, responde y posiciona.",
     ],
     alt: "Kirari, avatar chibi de Carolina, desarrolladora web de Soulett Studio",
   },
@@ -34,9 +34,9 @@ const members = [
     slot: "equipo-rinkaku",
     title: "Rinkaku · Santiago, 3D",
     tag: "La forma que adquiere la idea",
-    subtitle: "Diseño 3D y producción audiovisual",
+    subtitle: "Diseño 3D, animación y producción audiovisual",
     paragraphs: [
-      "Santiago es el responsable del modelado 3D, la animación, la edición de video y la gamificación. Toma una idea suelta y le da volumen, movimiento y una forma que se puede ver, tocar (casi) y recordar.",
+      "Santiago es el responsable del modelado y animación 3D, los motion graphics, la edición de video y la gamificación. Toma una idea suelta y le da volumen, movimiento y una forma que se puede ver, tocar (casi) y recordar.",
       "Como Rinkaku, es la forma de cada proyecto: donde una idea suelta empieza a tener silueta, volumen y personalidad.",
     ],
     alt: "Rinkaku, avatar chibi de Santiago, diseñador 3D de Soulett Studio",
@@ -66,10 +66,10 @@ export default function Equipo() {
       <section className={`section ${shared.pageHero}`} aria-labelledby="equipo-title">
         <div className="container">
           <h1 id="equipo-title" className="display">
-            Dos personas, tres avatares y mucha alma
+            Un estudio creativo de diseño web y 3D: dos personas, tres avatares
           </h1>
           <p className="lead">
-            Soulett Studio nace de juntar dos mundos: el desarrollo y diseño web, y el arte 3D. Somos un equipo pequeño a propósito: hablas directamente con quienes diseñan, programan y animan tu proyecto. Y como nos gusta hacer las cosas con personalidad, cada uno tiene su avatar.
+            Soulett Studio es un estudio creativo nacido en Ecuador de juntar dos mundos: el desarrollo y diseño web profesional, y el arte en animación 3D y motion graphics. Somos un equipo pequeño a propósito: trabajamos 100% en remoto para toda Latinoamérica y el mundo, y hablas directamente con quienes diseñan, programan y animan tu proyecto. Como nos gusta hacer las cosas con personalidad, cada uno tiene su avatar.
           </p>
           <div className={styles.heroMedia}>
             <Slot
@@ -116,7 +116,7 @@ export default function Equipo() {
           <Reveal className={styles.together}>
             <h2 className="title">Cómo trabajamos juntos</h2>
             <p className="lead">
-              Kirari y Rinkaku trabajan en paralelo desde el inicio: mientras uno estructura y programa, el otro diseña, modela y anima. Ika es justo eso: los dos juntos. El resultado es un proyecto coherente, sin teléfono descompuesto entre proveedores.
+              Kirari y Rinkaku trabajan en paralelo desde el inicio: mientras uno estructura y programa con enfoque de diseño web profesional, el otro diseña, modela y anima piezas de animación 3D y motion graphics. Ika es justo eso: los dos juntos. El resultado es un proyecto coherente, sin teléfono descompuesto entre proveedores.
             </p>
             <Button href="/trabajos">Mira lo que hemos creado juntos →</Button>
           </Reveal>

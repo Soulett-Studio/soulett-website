@@ -46,6 +46,7 @@
   margin-top: var(--space-8);
 }
 .seoGrid > * { min-width: 0; }
+.seoGrid article { height: 100%; }
 
 /* Combinado + CTA */
 .closing { padding-block: var(--space-6) calc(var(--space-12) + var(--space-12)); }

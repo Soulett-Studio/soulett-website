@@ -1,0 +1,55 @@
+/* Chips de filtro sobre sección oscura (Ultra Violet) · contrastes AA/AAA validados. Múltiplos de 8. */
+.wrapper {
+  display: grid;
+  gap: var(--space-6);
+}
+
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-2);
+}
+
+.chip {
+  font: 700 var(--fs-body) / 1 var(--font-body);
+  padding: 12px 24px;
+  border-radius: var(--radius-pill);
+  border: 3px solid var(--lemon);
+  background: transparent;
+  color: var(--lemon);
+  cursor: pointer;
+  transition: transform var(--dur-fast) var(--ease-bounce),
+              background-color var(--dur-fast),
+              color var(--dur-fast),
+              box-shadow var(--dur-fast) var(--ease-bounce);
+}
+
+@media (hover: hover) {
+  .chip:hover:not([aria-pressed="true"]) {
+    background: var(--lilac);
+    transform: translateY(-2px);
+  }
+}
+
+.chip[aria-pressed="true"] {
+  background: var(--cream);
+  color: var(--violet);
+  border-color: var(--cream);
+  box-shadow: 4px 4px 0 var(--lemon);
+}
+
+.chip:active {
+  transform: translate(2px, 2px);
+  box-shadow: none;
+}
+
+/* Filtrado en cliente sobre las cards renderizadas en SSR */
+.wrapper[data-filter="diseno-web"] [data-card]:not([data-tags~="diseno-web"]),
+.wrapper[data-filter="desarrollo"] [data-card]:not([data-tags~="desarrollo"]),
+.wrapper[data-filter="motion"] [data-card]:not([data-tags~="motion"]),
+.wrapper[data-filter="3d"] [data-card]:not([data-tags~="3d"]),
+.wrapper[data-filter="seo"] [data-card]:not([data-tags~="seo"]),
+.wrapper[data-filter="lab"] [data-card]:not([data-tags~="lab"]) {
+  display: none;
+}
